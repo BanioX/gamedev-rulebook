@@ -27,4 +27,8 @@
 - Use the smallest helper model that can do the job (rules/skills-agents.md).
 - Codebase maps such as graphify only after a measured trial: same three questions in one game
   repository with and without the map, tokens and answer quality compared. Claims on social
-  media are not a measurement.
+  media are not a measurement. Result 2026-12-20 (Chipstorm): graphify saved 12 % tokens and
+  half the search steps on orientation questions; use it on demand (below), not installed.
+- graphify on demand: for orientation in a large repository, `pip install graphifyy`, then
+  `graphify update .` in a scratch worktree (local, no AI cost, seconds), then `graphify query`.
+  No hook, no CLAUDE.md section, never commit `graphify-out/`.

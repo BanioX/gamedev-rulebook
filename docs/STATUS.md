@@ -16,7 +16,9 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung 1, Grundgerüst)
 - Werkbank (D-007): Planen, Tun, Prüfen, Lernen mit dir und deinen KIs, in `rules/ai-relay.md`.
 - Ponytail geprüft: passt zu «weniger ist mehr», kommt in den Messtest (Radar: trial).
 - Privates Repo `inspiration` steht.
+- Messtest (F1b): graphify spart 12 % Tokens und die Hälfte der Suchschritte, Einsatz nach Bedarf. Ponytail brachte nichts, abgelehnt.
+- Gemini-Schlüssel geholt, noch nicht eingetragen (geht nur am Computer).
 
 ## Nächster Schritt
 
-- F1b: Messtest graphify und Ponytail an Chipstorm. Danach F2: übrige Regeln ausschreiben, restliche Kurzbefehle und Helfer.
+- F2: übrige Regeln ausschreiben, restliche Kurzbefehle und Helfer.
