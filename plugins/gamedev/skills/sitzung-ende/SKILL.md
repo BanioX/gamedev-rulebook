@@ -12,3 +12,5 @@ description: Close a work session cleanly - status, roadmap, decisions, one less
 5. Answer in German, at most 8 lines: "Was habe ich heute gemacht?" in 3 to 5 plain points,
    the preview link, and the exact sentence for the next session:
    "Geh ins Repo <owner/repo> und mach /weiter F<n>."
+6. Say that this session can now be archived: the work lives in the repository, not in the chat.
+   Days in one session cost the most tokens (rules/token-economy.md).

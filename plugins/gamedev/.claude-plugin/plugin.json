@@ -1,6 +1,6 @@
 {
   "name": "gamedev",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "Project-neutral rulebook for indie game development with Claude: rules, session skills, helpers, lessons and a radar of new tools.",
   "author": {
     "name": "BanioX"

@@ -2,9 +2,9 @@
 
 | Nr. | Aufgabe | Fertig, wenn | Stand |
 |---|---|---|---|
-| F1 | Grundgerüst | Marktplatz und Plugin gültig, CORE lädt beim Start, 6 Regeln ganz, 26 als Gliederung, Kurzbefehle weiter, sitzung-ende, status, idee, befragen, lernen, lotse, einschaetzen, regelbuch-pflege, Prüfung grün | in Arbeit |
+| F1 | Grundgerüst | Marktplatz und Plugin gültig, CORE lädt beim Start, 6 Regeln ganz, 26 als Gliederung, Kurzbefehle weiter, sitzung-ende, status, idee, befragen, lernen, lotse, einschaetzen, regelbuch-pflege, Prüfung grün | erledigt |
 | F1b | Messtest graphify und Ponytail | dieselben 3 Fragen an Chipstorm mit und ohne, Tokens und Qualität verglichen, Entscheid im Radar | erledigt: graphify nach Bedarf, Ponytail abgelehnt |
-| F2 | Regeln ausschreiben und Helfer | alle 32 Regeln ganz, Helfer builder, checker, researcher, fact-checker, docs-keeper, artist, Skills playtest, balance, vorschau, uebernehmen, aufraeumen, veroeffentlichen | bereit |
+| F2 | Regeln ausschreiben und Helfer | alle 32 Regeln ganz, Helfer builder, checker, researcher, fact-checker, docs-keeper, artist, Skills playtest, balance, vorschau, uebernehmen, aufraeumen, veroeffentlichen | erledigt (Regeln zu Geld, Veröffentlichen, Recht warten auf dein Ja) |
 | F3 | Vorlage neues Spiel | `neues-spiel` legt ein lauffähiges Spiel nach dem Vorbild Chipstorm an, mit Prüfung, CI, Wiki, i18n, Spielstand | bereit |
 | F4 | Einbinden | Plugin in einem Spiel-Repo aktiv, `/lotse` und `/weiter` laufen dort | bereit |
 | F5 | Selbstverbesserung | tägliches Radar und wöchentliche Auswertung laufen als geplante Aufgaben, erste Berichte geprüft | bereit |

@@ -59,3 +59,7 @@ Format: **Lesson** - evidence - rule it produced.
 ## Inbox
 
 New lessons from game sessions land here; the weekly review sorts them into the sections above.
+
+- **Sessions kept open for days hit the weekly limit** (one game session stopped at the weekly
+  limit after days in the same chat, 2026-12-20). - rules/token-economy.md; `sitzung-ende` now
+  says the old session can be archived.
