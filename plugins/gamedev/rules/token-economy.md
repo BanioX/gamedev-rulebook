@@ -3,7 +3,9 @@
 > **Kurz (Deutsch):** Dein Kontingent ist oft schon am Mittwoch leer. Der grösste Hebel sind
 > kurze Sitzungen: Jede Nachricht liest den ganzen Verlauf mit, lange Sitzungen werden also
 > immer teurer. Dazu kommt: Recherche, Ideen und Bewertungen machen deine anderen KIs, Claude
-> baut nur. Bilder kosten viel, darum höchstens zehn pro Nachricht.
+> baut nur. Bilder kosten viel, darum höchstens zehn pro Nachricht. Modell der Sitzung: Opus
+> für Werkstatt, Planung und schwere Fehler, Sonnet für klare Aufträge, Haiku für Kleinkram,
+> Fable nur, wenn Opus scheitert. Kleines gibt Claude an günstigere Helfer ab.
 
 ## Where the tokens go (biggest first)
 
@@ -18,6 +20,25 @@
 5. **Scheduled tasks.** Each run is a full session. Keep them short; skip a run when there is
    nothing to do.
 6. **Reading whole files and logs.** Read sections, use search, keep command output short.
+
+## Which model for a session (owner's question, 20.12.2026)
+
+The owner picks the model when starting a session (the model picker in the app, `/model` in a
+running Claude Code session). Claude says which one fits when it recommends a new session.
+
+| Model | When | Usage |
+|---|---|---|
+| Opus | building the workflow, planning, hard bugs, judging art; the default | high |
+| Sonnet | clear orders after a plan: one feature, tests, translations | medium |
+| Haiku | small edits: status, an idea, typos | low |
+| Fable | only when Opus fails at the same task twice | highest |
+
+- In an Opus session the owner switches nothing: Claude hands small work to the helpers with
+  their fixed models (rules/skills-agents.md).
+- When the owner says the plan's limit is near, Claude hands more to Sonnet and Haiku helpers
+  and keeps only judgement and integration itself.
+- Pictures come from image models, not from Claude: which one for what is in the skill `brett`
+  ("Which image model").
 
 ## Rules
 
