@@ -13,7 +13,6 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F3)
 - Gemini-Schlüssel am Computer eintragen.
 - Entscheiden, ob das Repo öffentlich bleibt (privat geht als Marktplatz genauso).
 - Entscheiden, unter welcher Lizenz das Regelbuch steht (ohne Lizenz darf es niemand sonst nutzen).
-- Entscheiden, ob KI-Bilder (Figuren, Effekte) in die Spiele dürfen, mit Herkunft in RIGHTS (Voraussetzung für F6).
 
 ## Neu
 

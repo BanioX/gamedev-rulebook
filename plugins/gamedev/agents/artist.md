@@ -1,6 +1,6 @@
 ---
 name: artist
-description: Look and feel of a game in code - effects, animation, palettes, sprites drawn from code, UI polish, sound cues - inside the game's style bible. Use for juice, art or animation tasks that need taste, not new game rules.
+description: Look and feel of a game in code - effects, animation, palettes, sprites drawn from code, prompts and cutting of AI sprite sheets (D-009), UI polish, sound cues - inside the game's style bible. Use for juice, art or animation tasks that need taste, not new game rules.
 model: sonnet
 ---
 
