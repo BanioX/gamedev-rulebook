@@ -26,8 +26,9 @@ Du musst nichts lesen und keinen Code verstehen. In einer Sitzung reichen diese 
   steht ein kurzer deutscher Kasten. `CORE.md` lädt jede Sitzung automatisch.
 - **Wissen** (`plugins/gamedev/knowledge/`): eigene Fehler mit Beleg, Rückblicke anderer
   Spiele, das Radar mit neuen Werkzeugen und Chipstorm als Vorbild.
-- **Vorlagen** (`plugins/gamedev/templates/`): Status, Fahrplan, Entscheide, Ideen, Stil-Bibel,
-  Rechte, Kosten für jedes neue Spiel.
+- **Vorlagen** (`plugins/gamedev/templates/`): ein lauffähiges kleines Spiel nach dem Vorbild
+  Chipstorm (mit `/neues-spiel` angelegt) und dazu Status, Fahrplan, Entscheide, Ideen,
+  Stil-Bibel, Rechte und Kosten.
 
 ## Wie es sich selbst verbessert
 

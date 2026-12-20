@@ -18,3 +18,16 @@ jobs:
           node-version: 22
       - run: node tools/checks/run.mjs
       - run: npx -y @anthropic-ai/claude-code@latest plugin validate .
+
+  # The new-game template must stay runnable: scaffold a game and run its whole gate.
+  template:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node plugins/gamedev/skills/neues-spiel/scaffold.mjs "$RUNNER_TEMP/game" --name "Template Check"
+      - working-directory: ${{ runner.temp }}/game
+        run: npm install --no-audit --no-fund && npm run wiki && npm run gate && npm run wiki:check

@@ -26,8 +26,9 @@
 | `playtest`, `balance` | play and look; check values against targets |
 | `vorschau`, `uebernehmen`, `veroeffentlichen` | preview link; merge with the owner's yes; publish a test version |
 | `aufraeumen` | clean AI filler from a diff |
+| `neues-spiel` | new runnable game from the template (model Chipstorm) |
 
-Planned (FAHRPLAN): `neues-spiel`, `postmortem`, `trailer`, `store-seite`.
+Planned (FAHRPLAN): `postmortem`, `trailer`, `store-seite`.
 
 ## Helpers of the plugin (`agents/`)
 
