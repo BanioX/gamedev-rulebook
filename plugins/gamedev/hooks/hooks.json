@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/rules/CORE.md\"; echo; echo \"Rulebook folder: ${CLAUDE_PLUGIN_ROOT} (rules/, knowledge/, templates/). Read a topic file from rules/ before working on that topic.\""
+          }
+        ]
+      }
+    ]
+  }
+}
