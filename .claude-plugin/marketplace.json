@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Project-neutral rules, skills and knowledge for making and shipping indie games with Claude Code.",
-    "version": "0.4.1"
+    "version": "0.4.2"
   },
   "plugins": [
     {
       "name": "gamedev",
       "source": "./plugins/gamedev",
       "description": "Rules, session skills, helper profiles and lessons for every game repository.",
-      "version": "0.4.1"
+      "version": "0.4.2"
     }
   ]
 }

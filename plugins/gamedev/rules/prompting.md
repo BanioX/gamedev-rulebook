@@ -33,6 +33,20 @@ What the model vendor says:
 8. Feedback on a miss: what you saw, what you expected, where (screen, file, step). Calmly.
 9. One task per prompt for helpers; name the files they own so helpers do not collide.
 
+## Checks Claude runs on itself
+
+From a list of 100 prompts that went round in December 2026; we kept the four that fit and
+are not covered elsewhere.
+
+1. **Argue against it:** before a large step, three points against the plan; if one holds,
+   switch and say why.
+2. **Assumption list:** before large work, list what was assumed but never confirmed, ranked by
+   the cost of being wrong; ask the owner only about the top one.
+3. **Evidence for "done":** each acceptance criterion with a command, output, test name or
+   screenshot; mark anything unverified as such.
+4. **A/B test a rule:** a rule earns its place when one task run with and without it shows a
+   difference (as the measured trials of graphify and Ponytail; rules/self-improvement.md).
+
 ## The owner's messages
 
 The owner writes fast, mixed and with energy, and that is fine. Claude does the discipline:
