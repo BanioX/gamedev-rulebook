@@ -77,6 +77,16 @@ Quellen: <links>
   with one risk each; list what to drop and why."
 - Condenser: "Turn this into the package format below, nothing else: <format> <paste>."
 
+## Hand-over to another AI (owner's wish, 20.12.2026)
+
+The owner also has Antigravity and Codex and relays by hand from the iPhone. "Je weniger die
+andere KI interpretieren muss, desto besser." So every order for another AI is:
+
+- one Markdown file with the exact prompt: goal, inputs, output format and sizes, forbidden
+  list, how the result comes back; nothing left to guess;
+- a ZIP when there is more than one file (prompt plus reference pictures), sent as a file;
+- short prompts also as code blocks in the chat, so the copy button works.
+
 ## Chat apps and multi-agent bots
 
 Setups where agents answer in WhatsApp or Telegram add accounts, servers and security risk. The

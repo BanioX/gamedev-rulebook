@@ -15,6 +15,7 @@ Du musst nichts lesen und keinen Code verstehen. In einer Sitzung reichen diese 
 | `/weiter F3` oder «mach weiter» | liest Status und Fahrplan und arbeitet an der Aufgabe |
 | `/einschaetzen <Link>` | prüft ein Werkzeug oder Video aus YouTube, TikTok oder Instagram: übernehmen, beobachten oder ignorieren |
 | `/inspiration` + Bilder oder Links | bewertet deine Screenshots und Videos wie eine Pinnwand: übernehmen, beobachten, verwerfen |
+| `/brett` | Kunst-Werkstatt je Spiel: Brett mit Stil und Vorlagen, Prompts für deine Bild-KI, zuschneiden und einbauen |
 | `/idee ...` | parkt eine Idee, ohne die Arbeit zu unterbrechen |
 | `/befragen` | klärt offene Entscheide in Runden, mit Empfehlung |
 | `/status` | Stand in 10 Zeilen |
