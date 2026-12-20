@@ -19,6 +19,9 @@ Format: **Lesson** - evidence - rule it produced.
 - **A general "do everything" consent was not accepted by the session safety layer; merging
   needs a concrete yes that names the change** (private project, D-012 replaced by D-013). -
   rules/working-rules.md.
+- **Two agents built the same rulebook in parallel without knowing of each other** (Hermes
+  locally, Claude on GitHub, December 2026; docs/DECISIONS.md D-008). - rules/ai-relay.md: one
+  source per topic; other agents deliver files, Claude sorts them in.
 
 ## Scope
 

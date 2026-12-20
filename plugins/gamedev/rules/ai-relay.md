@@ -33,6 +33,7 @@ station 3 and use the checks alone at station 6.
 |---|---|---|---|
 | Claude helpers (subagents) | 5, 6 | inside the session, at most three at once | Claude usage |
 | ChatGPT, Gemini, Kimi, DeepSeek, Meta | 3, research | manual relay, prompts by Claude | none extra |
+| Hermes (agent on the owner's server) | 1, research | weekly trend scan; the owner brings its Markdown files, Claude sorts them into the radar; no second rulebook (D-008) | none extra |
 | Second AI called by Claude itself | 3 | an API key in the secure form (never in the chat) | free tier or owner's yes |
 | GitHub, Cloudflare | 5 to 7 | already connected | free tier |
 | Gaming PC | 5, 7 (GPU, Android, trailers) | Remote Control in the Claude desktop app | none |
