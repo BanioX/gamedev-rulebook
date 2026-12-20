@@ -1,9 +1,45 @@
-# AI relay: the owner's other AIs as a team
+# AI relay and the workbench: humans and AIs as one team
 
-> **Kurz (Deutsch):** Du hast fast unbegrenzt andere KIs (ChatGPT, Gemini, Kimi, DeepSeek,
-> Meta und mehr). Sie werden dein Team: Eine sammelt Ideen, eine zweite bewertet sie kritisch,
-> eine dritte fasst das Wichtigste kurz zusammen. Das Ergebnis bringst du mir als «Paket».
-> Claude schreibt dir die fertigen Prompts zum Kopieren. Claude spart so sein Kontingent fürs Bauen.
+> **Kurz (Deutsch):** Die Werkbank verbindet dich und alle KIs in einem Kreis: Planen, Tun,
+> Prüfen, Lernen. Du schreibst frei an einem Ort (Claude-Chat). Claude sortiert, holt bei Bedarf
+> eine zweite KI als Prüfer dazu, schreibt den Auftrag, baut, lässt prüfen, und du testest am
+> Schluss. So wenig Runden wie möglich, so viele wie nötig. Deine anderen KIs (ChatGPT, Gemini,
+> Kimi, DeepSeek, Meta) sind das Team für Ideen und Kritik; Claude schreibt dir die Prompts, du
+> bringst ein «Paket» zurück. Claude spart so sein Kontingent fürs Bauen.
+
+## The workbench (Plan, Do, Check, Act)
+
+Human and machine each keep their side: the owner gives ideas and judges the result, the AIs
+sort, plan, build and check. One place for input: the Claude chat. Stations:
+
+| PDCA | Station | Who | Done when |
+|---|---|---|---|
+| Plan | 1 Input | Owner, free text, any topic mix | message sent |
+| Plan | 2 Funnel | Claude: split into now, next, parking lot; drop what harms the goal (D-006) | one goal named |
+| Plan | 3 Audit (only if big or risky) | A second AI via the relay below | critic finds nothing new |
+| Plan | 4 Order | Claude: goal, 3 to 5 "done when", files, test path | owner sees the order |
+| Do | 5 Build | Claude and its helpers (builder, implementer) | checks green |
+| Check | 6 Review | Checks, then a fresh reviewer without the chat history | no open finding |
+| Check | 7 Test | Owner plays on the iPhone; screenshot or preview link first | owner's verdict |
+| Act | 8 Learn | Claude: lesson or rule change (`/lernen`), next loop | rulebook updated |
+
+Loops: as few as possible, as many as needed. Audit and review stop when a round finds nothing
+new, and after two rounds Claude asks the owner instead of looping on. Small tasks skip
+station 3 and use the checks alone at station 6.
+
+## What can be plugged in (on demand)
+
+| Plug | Station | How it connects | Cost |
+|---|---|---|---|
+| Claude helpers (subagents) | 5, 6 | inside the session, at most three at once | Claude usage |
+| ChatGPT, Gemini, Kimi, DeepSeek, Meta | 3, research | manual relay, prompts by Claude | none extra |
+| Second AI called by Claude itself | 3 | an API key in the secure form (never in the chat) | free tier or owner's yes |
+| GitHub, Cloudflare | 5 to 7 | already connected | free tier |
+| Gaming PC | 5, 7 (GPU, Android, trailers) | Remote Control in the Claude desktop app | none |
+| Design precedents (GameGene) | 3 | plugin, network blocked so far | check |
+
+A new plug enters through the radar (`knowledge/radar.md`) and a measured trial
+(`token-economy.md`), never because it is popular.
 
 ## When to relay
 

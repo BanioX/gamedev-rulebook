@@ -24,4 +24,4 @@ Columns: date | name and link | license | use for us | status
 | 2026-12-20 | Kimi, DeepSeek, Meta AI, ChatGPT, Gemini as relay team | various | Ideas, critique and summaries outside Claude's usage limit (rules/ai-relay.md) | adopted |
 | 2026-12-20 | ludo.ai (AI game art generator) | paid | Concept and style exploration only | new |
 | 2026-12-20 | Stefan 3D (YouTube creator, owner's role model) | - | Watch for techniques and workflows | new |
-
+| 2026-12-20 | Ponytail, "lazy senior dev" skill: simplicity ladder, review, audit, task-to-PR with review rounds <https://github.com/DietrichGebert/ponytail> | MIT | Fits "less is more": less code and fewer tokens (its own benchmark claims -45 % tokens); its review loop is station 6 of the workbench. Measure with the graphify trial before adopting | trial |
