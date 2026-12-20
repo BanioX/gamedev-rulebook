@@ -66,3 +66,11 @@ New lessons from game sessions land here; the weekly review sorts them into the 
 - **Sessions kept open for days hit the weekly limit** (one game session stopped at the weekly
   limit after days in the same chat, 2026-12-20). - rules/token-economy.md; `sitzung-ende` now
   says the old session can be archived.
+
+## Art
+
+- **Averaging an AI picture down to a fixed size makes it soft.** Bit cut to 32 px lost the face
+  and the owner saw it at once; sampling the picture's own pixel grid (35 x 58) kept it sharp
+  (Chipstorm commit `4ed1d34`). - skills/brett: `--native` by default.
+- **A colour picker without limits turns teal into green.** The mix of a dark screen and teal
+  light was nearest to a palette green (gamedev-rulebook F6). - skills/brett: `--use`.

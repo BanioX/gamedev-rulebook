@@ -12,6 +12,8 @@
 - Chipstorm `src/data/bosses.ts`: every boss attack is shown `telegraph` seconds before it hits.
 - Chipstorm `src/art/floors.ts`: LEDs blink over 4 frames, fans rotate (living background).
 - Aschenmond `docs/DECISIONS.md`: 8 baked directions per figure (voxel stacking), not hand frames.
+- Chipstorm `src/render/view.ts` `alive()`: one AI picture per direction breathes, hops, sways
+  and blinks in code; the owner: "jetzt sind sie nur steif" before, "wunderschön" after.
 
 ## Rules
 
@@ -30,6 +32,11 @@
 7. **Judge in motion:** review a short video or frame strip (frozen clock), not a still image
    (rigel `AGENTS.md`: a figure with a wavy trail looked wrong only in motion).
 8. **Pools:** animated sprites come from pools; no allocation per frame (performance.md).
+9. **Life without new pictures:** a figure from an image model (one pose per direction) gets
+   its life in code: idle breathing (scale y +-3.5 %, x the other way, origin at the feet), a
+   hop of 2 px and a sway of about 4 degrees per step, a lean into the walking direction, a blink
+   every few seconds (the glowing eye pixels swapped for the screen colour in a `_blink` frame
+   made at build time). Never rotate or scale the shadow with it.
 
 ## Checklist
 

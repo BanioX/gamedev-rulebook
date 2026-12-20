@@ -8,4 +8,4 @@
 | F3 | Vorlage neues Spiel | `neues-spiel` legt ein lauffähiges Spiel nach dem Vorbild Chipstorm an, mit Prüfung, CI, Wiki, i18n, Spielstand | erledigt |
 | F4 | Einbinden | Plugin in einem Spiel-Repo aktiv, `/lotse` und `/weiter` laufen dort | bereit |
 | F5 | Selbstverbesserung | tägliches Radar und wöchentliche Auswertung laufen als geplante Aufgaben, erste Berichte geprüft | bereit |
-| F6 | Kunst-Werkstatt je Spiel | ein Brett je Spiel (Stilbibel, Vorlagen mit Lizenz, Entwurf zum Streiten, Versuch A und B, Auswahl), eine Figur mit 8 Richtungen und ein Effekt als Sprite-Blatt im Spiel, Herkunft in RIGHTS | in Arbeit: Brett, Prompts, Zuschneider und 8 Richtungen in Chipstorm stehen; wartet auf die Bilder aus Gemini |
+| F6 | Kunst-Werkstatt je Spiel | ein Brett je Spiel (Stilbibel, Vorlagen mit Lizenz, Entwurf zum Streiten, Versuch A und B, Auswahl), eine Figur mit 8 Richtungen und ein Effekt als Sprite-Blatt im Spiel, Herkunft in RIGHTS | in Arbeit: Figur fertig (Bit aus Nano Banana 3, scharf zugeschnitten, atmet und blinzelt, 8 Richtungen in Chipstorm); der Effekt wartet auf die Bilder zu Prompt 3 und 4 |
