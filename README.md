@@ -21,7 +21,7 @@ Du musst nichts lesen und keinen Code verstehen. In einer Sitzung reichen diese 
 
 ## Was drin ist
 
-- **Regeln** (`plugins/gamedev/rules/`): 32 Themen von Engine bis Marketing. Oben in jeder Datei
+- **Regeln** (`plugins/gamedev/rules/`): 33 Themen von Engine bis Werkzeugkasten. Oben in jeder Datei
   steht ein kurzer deutscher Kasten. `CORE.md` lädt jede Sitzung automatisch.
 - **Wissen** (`plugins/gamedev/knowledge/`): eigene Fehler mit Beleg, Rückblicke anderer
   Spiele, das Radar mit neuen Werkzeugen und Chipstorm als Vorbild.
