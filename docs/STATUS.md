@@ -48,5 +48,8 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 
 ## Nächster Schritt
 
+- Werkstatt-Woche des Besitzers: Arbeitsablauf für Grafik im privaten Repo der Grafik-Pipeline
+  weiterbauen (Übergabe liegt dort in `docs/UEBERGABE.md`).
+
 - F6 abschliessen, sobald die Explosion da ist: zuschneiden, in Chipstorm einbauen, Auswahl
   und Bilder aus dem Spiel aufs Brett, Zeile in `docs/RIGHTS.md`. Danach F4.
