@@ -4,14 +4,16 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 
 ## In Arbeit
 
-- F6 Kunst-Werkstatt: Brett für Chipstorm, Prompts, Zuschneider (`skills/brett/cut.py`) und
-  8 Richtungen im Spiel stehen. Es fehlen die Bilder aus Gemini, dann Einbau, Bilder aus dem
-  Spiel und RIGHTS.
+- F6 Kunst-Werkstatt: Die Figur ist fertig. Bit aus Nano Banana 3 steht in Chipstorm, in
+  8 Richtungen, atmet, hüpft beim Gehen und blinzelt; Herkunft in `docs/RIGHTS.md`. Es fehlt
+  der Effekt (Explosion).
 
 ## Für den Besitzer zu tun
 
-- Die 4 Prompts aus `Chipstorm/art/board/PROMPTS.md` in der Gemini-App ausführen und die
-  Bilder an Claude schicken (Kunst-Brett Chipstorm).
+- Prompt 3 und 4 aus `Chipstorm/art/board/PROMPTS.md` (Explosion) in der Gemini-App mit
+  Nano Banana 3 ausführen, als PNG laden und an Claude schicken.
+- Wer Claude die Gemini-App selbst bedienen lassen will: eine Sitzung in der Claude-App auf dem
+  PC starten (Computer-Bedienung); eine Cloud-Sitzung kommt nicht an den PC.
 - Hermes sagen: Ponytail entfernen, sein Regelwerk nicht auf GitHub stellen, die Regeln aus
   `BanioX/gamedev-rulebook` lesen und die Wochenschau als Datei liefern (D-008).
 - Gemini-Schlüssel am Computer eintragen.
@@ -19,6 +21,12 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 - Entscheiden, unter welcher Lizenz das Regelbuch steht (ohne Lizenz darf es niemand sonst nutzen).
 
 ## Neu
+
+- F6: Zuschneider liest das Pixelraster des Bildes (`--native`) statt es weich zu rechnen,
+  und hält jede Figur bei ihren eigenen Farben (`--use`). Vorlage für Prompts mit genauen
+  Schritten je App und Sätzen zum Reparieren (`skills/brett/prompt-template.md`). Regel
+  «Leben ohne neue Bilder»: atmen, hüpfen, schwanken, blinzeln (`rules/animation.md`).
+  Vergleich der Bild-KIs: Nano Banana 3 zuerst, ChatGPT wenn es nah an alter Kunst bleiben soll.
 
 - F6: `/brett` für jedes Spiel. Brett als Design-Seite, Prompts A und B als MD und ZIP,
   Zuschneider (Grund weg, Raster, Palette, Kontur, Spiegeln). Chipstorm kann KI-Blätter laden,
@@ -40,5 +48,5 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 
 ## Nächster Schritt
 
-- F6 abschliessen, sobald die Bilder da sind: zuschneiden, in Chipstorm einbauen, Bilder aus
-  dem Spiel aufs Brett, Zeilen in `docs/RIGHTS.md`. Danach F4.
+- F6 abschliessen, sobald die Explosion da ist: zuschneiden, in Chipstorm einbauen, Auswahl
+  und Bilder aus dem Spiel aufs Brett, Zeile in `docs/RIGHTS.md`. Danach F4.

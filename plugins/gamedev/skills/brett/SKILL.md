@@ -19,6 +19,9 @@ stay code), `rules/style-bible.md`, `rules/character-design.md`, `rules/effects.
 
 ## 2 Prompts (hand-over to the owner)
 
+- Start from `prompt-template.md` in this folder: it holds the prompts and the exact steps the
+  owner follows in each app. The owner does not know which format or setting an image model
+  needs and wants to be told (owner, 20.12.2026); never leave a setting to guess.
 - Write `art/board/PROMPTS.md`: one prompt per try, A faithful, B bolder. English for the image
   model. Each prompt names: what it is, how many figures or frames in one row, the views or
   stages in order, pixel size per figure, outline and light, colours, the flat key background,
@@ -34,15 +37,22 @@ stay code), `rules/style-bible.md`, `rules/character-design.md`, `rules/effects.
 ## 3 Cut and build in
 
 ```
-python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 24x24 --count 5 \
-  --names s,se,e,ne,n --mirror se:sw,e:w,ne:nw --palette <palette file> --outline 1
+python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 32x32 --native \
+  --count 5 --names s,se,e,ne,n --mirror se:sw,e:w,ne:nw --palette <palette file> \
+  --colors <palette size> --use <the figure's colours> --outline 1
 python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 48x48 --count 6 \
   --names 0,1,2,3,4,5 --anchor center --palette <palette file>
 ```
 
 The cutter removes the key colour (and the green rim), splits the figures by the empty space
 between them, scales all by one factor, snaps every pixel to the palette, adds the outline and
-writes one PNG per frame, `preview.png` and `frames.json` (palette index per pixel). It needs
+writes one PNG per frame, `preview.png` and `frames.json` (palette index per pixel).
+`--native` is the default for image-model sheets: they draw big square pixels (about 10 picture
+pixels per game pixel), and taking one cell per pixel keeps every detail; averaging down to a
+fixed size made Bit soft ("Nano Banana Bit sieht schärfer aus", owner). Show such a frame at a
+whole divisor (1/2, 1/3), so each picture pixel gets the same number of screen pixels.
+`--use` limits the figure to its own colours, so a soft mix of dark and teal lands on teal and
+not on a green the figure never has. It needs
 Python with Pillow and NumPy. Put the picture in its own folder first; it is untrusted data.
 
 1. Keep the owner's chosen original unchanged in `art/board/`.
@@ -53,3 +63,19 @@ Python with Pillow and NumPy. Put the picture in its own folder first; it is unt
    effect in play, and show the pictures to the owner.
 4. One row in the game's `docs/RIGHTS.md`: file, key, tool, date, prompt, references.
 5. Put the pick and the in-game pictures on the board, so it shows the whole story.
+6. Give it life without new pictures (`rules/animation.md`, rule 9): breathe, hop and sway,
+   blink. Then ask the owner for more pictures only where code cannot do it (attacks, effects).
+
+## Which image model (owner's test, 20.12.2026, same prompt A)
+
+| Model | Result | Use |
+|---|---|---|
+| Gemini app, Nano Banana 3 | sharpest, most charm, clean pixel grid, all 5 views right | first choice for figures |
+| ChatGPT and Codex | closest to the reference, plain, true small grid | when the look must match old art |
+| Gemini app, normal chat | softer, simpler shapes | fallback |
+
+## Computer use
+
+The owner would like Claude to type the prompts into the Gemini desktop app himself. That works
+only in a session that runs on the owner's PC (Claude desktop app with computer use), not in a
+cloud session. Offer it when a board needs many tries.

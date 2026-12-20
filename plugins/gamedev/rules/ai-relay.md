@@ -37,6 +37,7 @@ station 3 and use the checks alone at station 6.
 | Second AI called by Claude itself | 3 | an API key in the secure form (never in the chat) | free tier or owner's yes |
 | GitHub, Cloudflare | 5 to 7 | already connected | free tier |
 | Gaming PC | 5, 7 (GPU, Android, trailers) | Remote Control in the Claude desktop app | none |
+| Apps on the owner's PC (Gemini app, browser) | 5 (art board tries) | computer use in a session started in the Claude desktop app on the PC; a cloud session cannot reach it | none |
 | Design precedents (GameGene) | 3 | plugin, network blocked so far | check |
 
 A new plug enters through the radar (`knowledge/radar.md`) and a measured trial
