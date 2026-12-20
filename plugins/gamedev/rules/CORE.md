@@ -73,6 +73,7 @@ engine, deploy, skills-agents, working-rules, prompting, effects, style-bible, l
 character-design, mechanics-balance, languages, wiki, trailers-store-assets, animation,
 look-and-feel, textures-art, audio, ui-input, performance, save-updates, testing-qa,
 monetization, legal-rights, marketing, release-checklist, scope-finishing, costs,
-accessibility, privacy-telemetry, harness-efficiency, self-improvement, learning-from-others.
+accessibility, privacy-telemetry, harness-efficiency, self-improvement, learning-from-others,
+toolbox (which tool and device does what).
 Knowledge: `knowledge/lessons.md` (our mistakes), `knowledge/postmortems.md` (other games),
 `knowledge/radar.md` (new tools), reference game: `knowledge/reference-chipstorm.md`.
