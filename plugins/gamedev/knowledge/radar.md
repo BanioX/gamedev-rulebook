@@ -1,0 +1,19 @@
+# Radar: new tools, skills, effects and projects
+
+> **Kurz (Deutsch):** Hier sammelt das tägliche Radar neue Funde aus dem Netz. Sammeln ist nicht
+> Übernehmen: Erst die wöchentliche Auswertung probiert die besten aus und baut sie ein.
+
+Status values: `new`, `trial`, `adopted`, `rejected (reason)`.
+Columns: date | name and link | license | use for us | status
+
+| Date | Find | License | Use for us | Status |
+|---|---|---|---|---|
+| 2026-12-20 | graphify, knowledge graph over code and docs <https://github.com/safishamsi/graphify> | check | Faster orientation in large game repositories; adds a CLAUDE.md section and a hook | new |
+| 2026-12-20 | GameGene plugin (design precedents from shipped games) | check | Design questions with sourced precedents; server blocked by the container network so far | trial |
+| 2026-12-20 | frontend-design plugin (Anthropic) | check | Better menus and HUD | new |
+| 2026-12-20 | Claude Code plugin marketplaces <https://code.claude.com/docs/en/plugin-marketplaces> | docs | Share this rulebook to all game repositories | adopted |
+| 2026-12-20 | Godot 4 mobile update <https://godotengine.org/article/godot-mobile-update-apr-2026/> | MIT | Alternative engine for 3D or native performance | new |
+| 2026-12-20 | Blender MCP (drive Blender from Claude for 3D models and renders) | check | 3D assets or store renders if a game goes 3D; needs Blender in the container | new |
+| 2026-12-20 | CLI-Anything (makes command-line interfaces for desktop software so agents can drive it) | check | Headless control of tools like Blender or audio editors | new |
+| 2026-12-20 | Matt Pocock skills (grilling, planning skills for Claude Code) | MIT | Our `befragen` skill already follows his grilling pattern; check his newer skills | trial |
+| 2026-12-20 | High-star GitHub repositories on game dev and Claude skills (weekly scan) | varies | Source for the radar; stars are a hint, not proof | adopted |
