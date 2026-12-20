@@ -1,7 +1,8 @@
 # Textures and art
 
-> **Kurz (Deutsch):** Grafik entsteht aus Code, mit fester Farbpalette. So gibt es keine
-> Rechte-Probleme und alles lässt sich per Skript neu bauen und ansehen.
+> **Kurz (Deutsch):** Böden, Teilchen, Oberfläche und Icons entstehen aus Code, mit fester
+> Farbpalette. Figuren, Bosse und Effekte dürfen aus Bild-KIs kommen (D-009): zwei Versuche auf
+> dem Brett, du wählst, Herkunft in RIGHTS.md.
 
 ## Evidence
 
@@ -13,11 +14,15 @@
   occlusion, rim light and outline computed in code (no sprite sheets). A1X `docs/RELEASE.md`:
   all images made from the game itself.
 - Project Byte-Ninja `CLAUDE.md`: atlas cached by hash; `npm run brand` builds logo, icons, splash.
+- Owner, 2026-12-20 (D-009): AI pictures are the way for characters, because code art reaches
+  its limits there and the owner does not draw. knowledge/radar.md: nb3-pixel-character-craft.
 
 ## Rules
 
-1. **Art is code:** sprites, floors, icons and logos are generated from `src/art`; the atlas is a
-   build output (not committed when large; the hash cache avoids rebuilds).
+1. **Code or AI, by kind:** floors, particles, UI and icons are generated from `src/art`;
+   characters, bosses and effect sheets may come from image models (D-009). AI sheets sit in
+   `art/ai/<name>/` with the prompt file; a script cuts them (chroma key, fixed slots, mirrored
+   directions) into the atlas, which stays a build output.
 2. **One palette:** drawing functions accept palette indexes only. Add a colour to the palette file
    first, then use it. Darker and lighter variants come from helper functions, not new hex values.
 3. **Pixel painter order:** fill, shade (light top left), then outline last, so contours stay clean.
@@ -36,4 +41,5 @@
 
 - [ ] `npm run art` is reproducible from a clean checkout.
 - [ ] Preview PNG of every new sprite looked at.
-- [ ] RIGHTS.md updated if anything external came in.
+- [ ] RIGHTS.md updated if anything external or AI-made came in.
+- [ ] AI sheet: two tries shown, the owner picked one, palette and size checked in the game.

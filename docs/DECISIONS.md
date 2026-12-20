@@ -45,6 +45,16 @@ kein neuer Server: Die Werkbank ist eine Regel, weitere KIs werden nach Bedarf e
 Grund: Wunsch des Besitzers (alle Möglichkeiten verbinden, nach Bedarf). Ein eigenes
 Steuer-System zu bauen hielte vom Ziel ab (D-006), darum zuerst die schlanke Form.
 
+## D-009 KI-Bilder für Figuren und Effekte (2026-12-20)
+
+Entscheid: Figuren, Bosse und Effekte dürfen aus Bild-KIs kommen (Gemini-App, ChatGPT und
+ähnliche), über das Brett je Spiel aus F6: Claude schreibt die Prompts und Entwürfe, die KI
+zeichnet je zwei Versuche, der Besitzer wählt, Claude schneidet die Blätter zu, baut sie ein und
+prüft sie im Spiel. Böden, Teilchen, Oberfläche und Icons entstehen weiter aus Code. Jedes
+KI-Bild bekommt eine Zeile in `docs/RIGHTS.md` (Werkzeug, Datum, Prompt, Vorlagen mit Lizenz).
+Grund: Ja des Besitzers: «KI-Bilder und KI-Inhalte sind Go-to, da ich nicht mal Strichmännchen
+zeichnen kann.» Grafik aus Code stösst bei Figuren und grossen Effekten an Grenzen.
+
 ## D-008 Ein Regelbuch, eine Quelle (2026-12-20)
 
 Entscheid: Dieses Repo ist die einzige Quelle des Regelbuchs. Das lokale Regelwerk von Hermes

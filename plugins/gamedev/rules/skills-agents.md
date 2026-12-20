@@ -35,7 +35,7 @@ Planned (FAHRPLAN): `postmortem`, `trailer`, `store-seite`.
 | Helper | Model | Job |
 |---|---|---|
 | `builder` | opus | game code across modules, hard bugs, merges |
-| `artist` | sonnet | effects, animation, art and sound from code, inside the style bible |
+| `artist` | sonnet | effects, animation, art and sound from code, prompts and cutting of AI sheets (D-009), inside the style bible |
 | `checker` | sonnet | gate, browser tests, pictures; changes no code |
 | `researcher` | sonnet | web research in German with sources |
 | `fact-checker` | sonnet | second check of texts, facts and names |

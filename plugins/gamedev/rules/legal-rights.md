@@ -3,6 +3,7 @@
 > **Kurz (Deutsch):** Nichts kopieren: keine fremden Namen, Figuren, Musik oder Grafiken, auch
 > keine Hommage. Herkunft jeder Datei steht in RIGHTS.md. Rechtliche Schritte wie Marke,
 > Firma, Verträge oder Datenschutzerklärung entscheidest du; Claude bereitet sie nur vor.
+> KI-Bilder sind erlaubt (D-009), mit Herkunft in RIGHTS.md.
 
 ## Evidence
 
@@ -38,3 +39,8 @@
 8. **No tracking, no ad SDKs** keeps privacy simple (rules/privacy-telemetry.md).
 9. Contracts, company form, trademark filing, taxes and consumer-law questions: the owner
    decides, ideally with a professional. Claude states the question and the default, no more.
+10. **AI pictures and other AI content** are allowed (docs/DECISIONS.md D-009). Each one gets a
+    RIGHTS.md row: tool, date, prompt, and every reference with its license (public domain, CC0
+    or CC BY with credit only). Prompts never name other games, their characters or living
+    artists. Use only tools whose terms allow commercial use. AI output is often not protected
+    by copyright, so others may copy it; the game's own value is its name, code and whole.
