@@ -11,6 +11,7 @@ indie developer (the owner). It is a Claude Code plugin marketplace: the plugin 
 | `.claude-plugin/marketplace.json` | Marketplace with the plugin `gamedev` |
 | `plugins/gamedev/rules/` | One topic per file, English, a German box "Kurz (Deutsch)" on top; `CORE.md` is loaded at every session start by a hook |
 | `plugins/gamedev/skills/` | Skills (`/weiter`, `/sitzung-ende`, `/lotse`, `/einschaetzen`, `/lernen`, ...) |
+| `plugins/gamedev/agents/` | Helper profiles with fixed models (builder, artist, checker, researcher, fact-checker, docs-keeper) |
 | `plugins/gamedev/knowledge/` | Lessons with evidence, postmortems, radar of new tools, reference game, retired rules |
 | `plugins/gamedev/templates/` | Templates for new games |
 | `docs/` | German docs of this repository: status, roadmap, decisions |
