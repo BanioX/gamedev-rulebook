@@ -14,6 +14,7 @@ Du musst nichts lesen und keinen Code verstehen. In einer Sitzung reichen diese 
 | `/lotse` oder «wo soll ich ansetzen?» | sagt dir, was heute dran ist und was du ignorieren kannst |
 | `/weiter F3` oder «mach weiter» | liest Status und Fahrplan und arbeitet an der Aufgabe |
 | `/einschaetzen <Link>` | prüft ein Werkzeug oder Video aus YouTube, TikTok oder Instagram: übernehmen, beobachten oder ignorieren |
+| `/inspiration` + Bilder oder Links | bewertet deine Screenshots und Videos wie eine Pinnwand: übernehmen, beobachten, verwerfen |
 | `/idee ...` | parkt eine Idee, ohne die Arbeit zu unterbrechen |
 | `/befragen` | klärt offene Entscheide in Runden, mit Empfehlung |
 | `/status` | Stand in 10 Zeilen |
@@ -21,7 +22,7 @@ Du musst nichts lesen und keinen Code verstehen. In einer Sitzung reichen diese 
 
 ## Was drin ist
 
-- **Regeln** (`plugins/gamedev/rules/`): 33 Themen von Engine bis Werkzeugkasten. Oben in jeder Datei
+- **Regeln** (`plugins/gamedev/rules/`): 35 Themen von Engine bis Werkzeugkasten. Oben in jeder Datei
   steht ein kurzer deutscher Kasten. `CORE.md` lädt jede Sitzung automatisch.
 - **Wissen** (`plugins/gamedev/knowledge/`): eigene Fehler mit Beleg, Rückblicke anderer
   Spiele, das Radar mit neuen Werkzeugen und Chipstorm als Vorbild.

@@ -85,6 +85,7 @@ character-design, mechanics-balance, languages, wiki, trailers-store-assets, ani
 look-and-feel, textures-art, audio, ui-input, performance, save-updates, testing-qa,
 monetization, legal-rights, marketing, release-checklist, scope-finishing, costs,
 accessibility, privacy-telemetry, harness-efficiency, self-improvement, learning-from-others,
-toolbox (which tool and device does what).
+toolbox (which tool and device does what), token-economy, ai-relay (the owner's other AIs).
 Knowledge: `knowledge/lessons.md` (our mistakes), `knowledge/postmortems.md` (other games),
-`knowledge/radar.md` (new tools), reference game: `knowledge/reference-chipstorm.md`.
+`knowledge/radar.md` (new tools), `knowledge/inspiration.md`, `knowledge/taste.md`,
+reference game: `knowledge/reference-chipstorm.md`.
