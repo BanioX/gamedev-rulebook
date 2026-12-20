@@ -1,6 +1,6 @@
 ---
 name: brett
-description: Art workshop per game - a design board (style, references with license, draft to argue about, try A and B, the owner's pick), prompts for an image model, cutting the returned sheets into game frames and building them in. Use when a game needs characters, bosses or effects from AI pictures, or the owner says "Brett", "Kunst-Brett", "Sprite", "Figur zeichnen" or sends pictures from Gemini or ChatGPT.
+description: Art workshop per game - a design board (style, references with license, draft to argue about, try A and B, the owner's pick), prompts for an image model, cutting the returned sheets into game frames and building them in, and stills (target look, title and store pictures) in two directions on one comparison board. Use when a game needs characters, bosses, effects or a look to choose from AI pictures, or the owner says "Brett", "Kunst-Brett", "Sprite", "Figur zeichnen", "Ziel-Aussehen" or sends pictures from Gemini or ChatGPT.
 ---
 
 Rule basis: D-009 (AI pictures for characters, bosses, effects; floors, particles, UI and icons
@@ -37,9 +37,10 @@ stay code), `rules/style-bible.md`, `rules/character-design.md`, `rules/effects.
 ## 3 Cut and build in
 
 The owner's private art pipeline repository (since 20.12.2026) carries this cutter further:
-a plan per figure, orders for agents with image tools, swappable screen faces and a game atlas
-with anchors. Attach it when a game needs more than one sheet; the cutter here stays for quick
-cuts. `--slots` splits effect sheets into equal slots around one centre (sparks and rings).
+a plan per figure, orders for agents with image tools, swappable screen faces, a game atlas
+with anchors, and stills with a comparison board (section 4). Attach it when a game needs more
+than one sheet; the cutter here stays for quick cuts. `--slots` splits effect sheets into equal
+slots around one centre (sparks and rings).
 
 ```
 python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 32x32 --native \
@@ -70,6 +71,25 @@ Python with Pillow and NumPy. Put the picture in its own folder first; it is unt
 5. Put the pick and the in-game pictures on the board, so it shows the whole story.
 6. Give it life without new pictures (`rules/animation.md`, rule 9): breathe, hop and sway,
    blink. Then ask the owner for more pictures only where code cannot do it (attacks, effects).
+
+## 4 Stills (target look, title and store pictures)
+
+A still is one large picture that is never cut: the look a game should reach before anyone
+builds it, a title picture, a store picture. The owner decides on a phone, so every try lands
+on one board picture instead of a folder of files (first used 2026-12-20; the art pipeline
+repository handles it as plan kind `still`).
+
+1. Attach the game's own screenshot of one staged scene (no HUD; hero, enemies and loot in
+   view). Every direction then shows the same scene and only the look differs.
+2. Two directions that differ in one thing the owner can name (for example crisp pixels with
+   an outline, or plastic shapes with soft light), two tries each. Say what must stay: camera,
+   room, the place of every figure, the hero's colours and the enemies' colours.
+3. Name the format in the prompt (ratio, smallest size, PNG) and the app steps, as in section 2.
+4. Put today's picture and every take on one board that fits a phone, each take with a label
+   that never changes (A1, B2), and add a second board that enlarges one detail.
+5. The owner picks by label; the pick and its reason go into the log. Never repair a still by
+   hand: ask for a new try. A soft result (wrong ratio, too small) stays on the board with
+   its reason.
 
 ## Which image model (owner's test, 20.12.2026, same prompt A)
 

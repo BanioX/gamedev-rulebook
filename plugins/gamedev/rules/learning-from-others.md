@@ -26,8 +26,9 @@
    typical look are not (rules/legal-rights.md). A role-model note lists what we learn and
    what we do differently.
 5. **Precedents for design questions:** use the `gamegene:game-design-consult` skill when its
-   server is reachable; say so when it is not. Check every precedent against our own game and
-   its player, not the other game's.
+   server is reachable; say so when it is not. Label each precedent by how it was read (opened
+   page, search snippet, memory) and repeat a maker's statement only from an opened page.
+   Check every precedent against our own game and its player, not the other game's.
 6. **Read the genre's best sellers and flops** once per game before the store page: price, tags,
    trailer length, review complaints. Write the notes in `docs/RECHERCHE.md` of that game.
 7. **Rejected is a result:** keep rejected finds in the radar with the reason, so they are not

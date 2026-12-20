@@ -1,17 +1,22 @@
 # Status
 
-Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
+Stand: 2026-12-20, zuletzt von: Claude (Sitzung Werkstatt: Standbilder)
 
 ## In Arbeit
 
 - F6 Kunst-Werkstatt: Die Figur ist fertig. Bit aus Nano Banana 3 steht in Chipstorm, in
-  8 Richtungen, atmet, hüpft beim Gehen und blinzelt; Herkunft in `docs/RIGHTS.md`. Es fehlt
-  der Effekt (Explosion).
+  8 Richtungen, atmet, hüpft beim Gehen und blinzelt; Herkunft in `docs/RIGHTS.md`. Die
+  Explosion ist in der Werkstatt gewählt und als Atlas gebaut, im Spiel fehlt sie noch.
+- Standbilder: Die Werkstatt bestellt jetzt auch ein grosses Bild in zwei Richtungen, zeigt
+  alle Versuche auf einer Tafel fürs Handy und hält die Auswahl nach Kürzel (A1, B2) fest.
+  Der erste Bildauftrag (ein Ziel-Aussehen) liegt beim Besitzer. Die Übergabe der Werkstatt
+  steht in deren `docs/UEBERGABE.md`.
 
 ## Für den Besitzer zu tun
 
-- Prompt 3 und 4 aus `Chipstorm/art/board/PROMPTS.md` (Explosion) in der Gemini-App mit
-  Nano Banana 3 ausführen, als PNG laden und an Claude schicken.
+- Bildauftrag «Ziel-Aussehen»: beide Prompts in der Gemini-App und in ChatGPT ausführen, das
+  Bild aus dem Spiel anhängen, die Ergebnisse als PNG an Claude schicken. Oder einem Agenten
+  mit Bildwerkzeug den Auftrag aus der Werkstatt geben.
 - Wer Claude die Gemini-App selbst bedienen lassen will: eine Sitzung in der Claude-App auf dem
   PC starten (Computer-Bedienung); eine Cloud-Sitzung kommt nicht an den PC.
 - Hermes sagen: Ponytail entfernen, sein Regelwerk nicht auf GitHub stellen, die Regeln aus
@@ -21,6 +26,11 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 - Entscheiden, unter welcher Lizenz das Regelbuch steht (ohne Lizenz darf es niemand sonst nutzen).
 
 ## Neu
+
+- Standbilder im Kurzbefehl `/brett` (Abschnitt 4): Ziel-Aussehen, Titel- und Ladenbilder als
+  ein grosses Bild in zwei Richtungen, dieselbe Szene aus dem eigenen Spiel als Anhang, jeder
+  Versuch mit festem Kürzel auf einer Tafel. Lehre aus der ersten Design-Recherche: Jedes
+  Vorbild trägt die Angabe, wie es gelesen wurde (Seite geöffnet, Suchauszug, Gedächtnis).
 
 - F6: Zuschneider liest das Pixelraster des Bildes (`--native`) statt es weich zu rechnen,
   und hält jede Figur bei ihren eigenen Farben (`--use`). Vorlage für Prompts mit genauen
@@ -48,8 +58,6 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 
 ## Nächster Schritt
 
-- Werkstatt-Woche des Besitzers: Arbeitsablauf für Grafik im privaten Repo der Grafik-Pipeline
-  weiterbauen (Übergabe liegt dort in `docs/UEBERGABE.md`).
-
-- F6 abschliessen, sobald die Explosion da ist: zuschneiden, in Chipstorm einbauen, Auswahl
-  und Bilder aus dem Spiel aufs Brett, Zeile in `docs/RIGHTS.md`. Danach F4.
+- F4: das Regelbuch in einem Spiel-Repo einbinden und dort `/lotse` und `/weiter` prüfen.
+  F6 schliesst ab, sobald die gewählten Bilder im Spiel eingebaut sind (Auswahl und Bilder aus
+  dem Spiel aufs Brett, Zeile in `docs/RIGHTS.md`).
