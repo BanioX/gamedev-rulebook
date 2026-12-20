@@ -35,3 +35,12 @@ Simulation, Wiki, Trailer und Anleitung aus dem Spiel.
 Entscheid: Claude darf Änderungen ablehnen, die dem Ziel schaden (veröffentlichen, verdienen,
 lernen), auch wenn der Besitzer sie wünscht. Immer offen mit Grund und besserem Vorschlag; mit
 «trotzdem» entscheidet der Besitzer. Grund: ausdrücklicher Wunsch des Besitzers.
+
+## D-007 Die Werkbank (2026-12-20)
+
+Entscheid: Mensch und KIs arbeiten im Kreis Planen, Tun, Prüfen, Lernen (`rules/ai-relay.md`).
+Der Besitzer schreibt frei an einem Ort, Claude sortiert, eine zweite KI prüft nur grosse oder
+heikle Pläne, Claude baut, ein frischer Prüfer und der Besitzer testen. Kein eigenes System,
+kein neuer Server: Die Werkbank ist eine Regel, weitere KIs werden nach Bedarf eingesteckt.
+Grund: Wunsch des Besitzers (alle Möglichkeiten verbinden, nach Bedarf). Ein eigenes
+Steuer-System zu bauen hielte vom Ziel ab (D-006), darum zuerst die schlanke Form.
