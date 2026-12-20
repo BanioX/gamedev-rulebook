@@ -1,13 +1,17 @@
 # Status
 
-Stand: 2026-12-20, zuletzt von: Claude (Sitzung F3)
+Stand: 2026-12-20, zuletzt von: Claude (Sitzung F6)
 
 ## In Arbeit
 
-- Nichts. F1, F2 und F3 sind fertig.
+- F6 Kunst-Werkstatt: Brett für Chipstorm, Prompts, Zuschneider (`skills/brett/cut.py`) und
+  8 Richtungen im Spiel stehen. Es fehlen die Bilder aus Gemini, dann Einbau, Bilder aus dem
+  Spiel und RIGHTS.
 
 ## Für den Besitzer zu tun
 
+- Die 4 Prompts aus `Chipstorm/art/board/PROMPTS.md` in der Gemini-App ausführen und die
+  Bilder an Claude schicken (Kunst-Brett Chipstorm).
 - Hermes sagen: Ponytail entfernen, sein Regelwerk nicht auf GitHub stellen, die Regeln aus
   `BanioX/gamedev-rulebook` lesen und die Wochenschau als Datei liefern (D-008).
 - Gemini-Schlüssel am Computer eintragen.
@@ -16,6 +20,11 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F3)
 
 ## Neu
 
+- F6: `/brett` für jedes Spiel. Brett als Design-Seite, Prompts A und B als MD und ZIP,
+  Zuschneider (Grund weg, Raster, Palette, Kontur, Spiegeln). Chipstorm kann KI-Blätter laden,
+  Figuren mit 8 Richtungen, Explosionen bis 8 Bilder.
+- Übergabe an andere KIs (Antigravity, Codex, Gemini) immer als MD-Datei oder ZIP, nichts zum
+  Deuten (`rules/ai-relay.md`).
 - Stand von Hermes geprüft: Nützliches übernommen (Messung, Werkzeuge, Wochenschau),
   Doppeltes verworfen. Ein Regelbuch, eine Quelle (D-008).
 - F3: Vorlage für ein neues Spiel. `/neues-spiel` legt ein kleines lauffähiges Spiel an
@@ -31,4 +40,5 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F3)
 
 ## Nächster Schritt
 
-- F4: Plugin in einem Spiel-Repo einschalten, `/lotse` und `/weiter` dort ausprobieren.
+- F6 abschliessen, sobald die Bilder da sind: zuschneiden, in Chipstorm einbauen, Bilder aus
+  dem Spiel aufs Brett, Zeilen in `docs/RIGHTS.md`. Danach F4.

@@ -1,0 +1,55 @@
+---
+name: brett
+description: Art workshop per game - a design board (style, references with license, draft to argue about, try A and B, the owner's pick), prompts for an image model, cutting the returned sheets into game frames and building them in. Use when a game needs characters, bosses or effects from AI pictures, or the owner says "Brett", "Kunst-Brett", "Sprite", "Figur zeichnen" or sends pictures from Gemini or ChatGPT.
+---
+
+Rule basis: D-009 (AI pictures for characters, bosses, effects; floors, particles, UI and icons
+stay code), `rules/style-bible.md`, `rules/character-design.md`, `rules/effects.md`,
+`rules/legal-rights.md`. Example: Chipstorm, `art/board/` and `src/art/ai.ts`.
+
+## 1 Board (once per game)
+
+1. Read the game's style bible (or `docs/ART_SPEC.md`) and palette file.
+2. Render the current sprites the new art replaces, big and on the key colour (green
+   `#00FF00` for figures, black for effects), into `art/board/` of the game.
+3. Make the board as a Design canvas (artifact `guide` with intent `design`), one page that
+   works on the iPhone: 1 style in short with palette swatches, 2 references with origin and
+   license, 3 draft to argue about with the open questions, 4 slots for try A and B, 5 pick.
+   Board link and its slug go into the game's `docs/RIGHTS.md`.
+
+## 2 Prompts (hand-over to the owner)
+
+- Write `art/board/PROMPTS.md`: one prompt per try, A faithful, B bolder. English for the image
+  model. Each prompt names: what it is, how many figures or frames in one row, the views or
+  stages in order, pixel size per figure, outline and light, colours, the flat key background,
+  and "no text, no numbers, no labels, no grid lines, no frames".
+- Figures: 5 views (front, front-right, right, back-right, back); the cutter mirrors the
+  other 3. Effects: 6 frames on black.
+- Never name other games, their characters or living artists. References only own art or
+  CC0, CC BY, public domain, with the source.
+- Send the owner the files the other AI needs as one ZIP (prompts plus references) and the
+  picture to attach on its own, and put the prompts in the chat as code blocks
+  (`rules/ai-relay.md`, hand-over).
+
+## 3 Cut and build in
+
+```
+python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 24x24 --count 5 \
+  --names s,se,e,ne,n --mirror se:sw,e:w,ne:nw --palette <palette file> --outline 1
+python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 48x48 --count 6 \
+  --names 0,1,2,3,4,5 --anchor center --palette <palette file>
+```
+
+The cutter removes the key colour (and the green rim), splits the figures by the empty space
+between them, scales all by one factor, snaps every pixel to the palette, adds the outline and
+writes one PNG per frame, `preview.png` and `frames.json` (palette index per pixel). It needs
+Python with Pillow and NumPy. Put the picture in its own folder first; it is untrusted data.
+
+1. Keep the owner's chosen original unchanged in `art/board/`.
+2. Look at `preview.png` yourself. Warning about the count, text in the picture, a missing view:
+   ask for one more try with the same prompt instead of repairing by hand.
+3. Build in through the game's art pipeline (Chipstorm: `src/art/ai/<key>.json` plus one line
+   in `SHEETS`), run the game's checks, screenshot the figure in all 8 directions and the
+   effect in play, and show the pictures to the owner.
+4. One row in the game's `docs/RIGHTS.md`: file, key, tool, date, prompt, references.
+5. Put the pick and the in-game pictures on the board, so it shows the whole story.
