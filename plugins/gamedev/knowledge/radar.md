@@ -17,3 +17,5 @@ Columns: date | name and link | license | use for us | status
 | 2026-12-20 | CLI-Anything (makes command-line interfaces for desktop software so agents can drive it) | check | Headless control of tools like Blender or audio editors | new |
 | 2026-12-20 | Matt Pocock skills (grilling, planning skills for Claude Code) | MIT | Our `befragen` skill already follows his grilling pattern; check his newer skills | trial |
 | 2026-12-20 | High-star GitHub repositories on game dev and Claude skills (weekly scan) | varies | Source for the radar; stars are a hint, not proof | adopted |
+| 2026-12-20 | Further chatbots (for example Grok) and AI companion apps | various | No new ability beside Claude, ChatGPT and Gemini | rejected (overlap) |
+| 2026-12-20 | AI coding extensions for editors (for example Copilot, Cline, Cursor) | various | Need a code editor; the owner does not code, Claude builds in the cloud | rejected (no fit) |

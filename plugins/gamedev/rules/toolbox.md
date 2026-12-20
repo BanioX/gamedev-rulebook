@@ -13,6 +13,13 @@ The iPhone is always there (about 90 % of the owner's messages). The gaming PC a
 not on all the time: ask at session start and when a task needs them (rules/CORE.md, device check).
 Claude may request any new tool or a computer folder when a task needs it.
 
+## The owner as supporter
+
+The owner wants to help: sign up for a service, install an app on the PC, approve a request,
+switch a device on, paste a link or a screenshot, test on the phone. When a tool would make a
+task faster or better, ask the owner in one line: what, why, cost, what the owner has to do
+(click by click). Never ask for passwords or keys in the chat; use the secure credential form.
+
 ## Roles
 
 | Tool | Role | Not for |
@@ -52,6 +59,13 @@ Claude may request any new tool or a computer folder when a task needs it.
   Cost decision of the owner.
 - On the radar, not now: OBS and DaVinci Resolve (our trailer pipeline is code), Blender MCP
   (only if a game goes 3D).
+
+## Other AI tools (chatbots, coding extensions)
+
+There are many more (other chatbots, AI companions, coding extensions for editors). We already
+have three AI subscriptions; another chatbot adds no new ability. Coding extensions live inside
+a code editor, and the owner does not use one. Default verdict: ignore, unless `/einschaetzen`
+shows a concrete gain for a current task.
 
 ## Store order
 
