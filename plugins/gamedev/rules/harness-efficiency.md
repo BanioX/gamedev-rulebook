@@ -42,8 +42,7 @@ Sources: <https://code.claude.com/docs/en/best-practices>, <https://code.claude.
 - Read only the sections you need (`STATUS.md` parts, not whole archives).
 - Delegate broad searches to an explore helper and keep only its conclusion.
 - Generated files (wiki, DESIGN.md) are not read for understanding; read the data tables.
-- Codebase maps (for example graphify, a knowledge graph over code and docs) are on the radar;
-  adopt only when a measurement in a real game repository shows saved time.
+- Codebase maps (graphify): measured and used on demand only, see token-economy.md.
 
 ## Speed in the cloud container
 
