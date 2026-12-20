@@ -7,6 +7,12 @@
 
 The owner's current tools (December 2026). Update this file when a tool is added or dropped.
 
+## Availability
+
+The iPhone is always there (about 90 % of the owner's messages). The gaming PC and the laptop are
+not on all the time: ask at session start and when a task needs them (rules/CORE.md, device check).
+Claude may request any new tool or a computer folder when a task needs it.
+
 ## Roles
 
 | Tool | Role | Not for |

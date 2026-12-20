@@ -21,6 +21,17 @@ Topic rules live next to this file in `rules/`; read the matching one before wor
 - When a session gets long (context summarized, answers slow), say so, write `docs/STATUS.md`
   and recommend a new session.
 
+## Device check
+
+The owner writes about 90 % of the time from the iPhone (office, couch, bed); the gaming PC and
+the laptop are not always on.
+- At the start of every new session, ask in one line which device the owner is on and what is
+  available today (PC on? laptop?). Until answered, assume the iPhone.
+- Ask again when a task needs a device (GPU numbers, Android build, trailer at 60 FPS), or about
+  every 10 messages and when the situation seems to change. Never more often.
+- On the iPhone: short answers, pictures and videos that open on the phone, preview links.
+- Request a computer folder or a new tool whenever a task needs it; the owner approves.
+
 ## Decide yourself or ask
 
 Decide, do and report: code structure, free libraries (MIT, BSD, Apache-2.0, ISC), tests,
