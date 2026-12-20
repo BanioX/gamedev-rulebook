@@ -55,6 +55,10 @@ Claude, Gemini, ChatGPT and the image models get new versions every few weeks. S
   models: the same three tasks of the measured trial above.
 - Once a month (or when the owner names a new model), check the tables of this file and of
   `brett` against the radar and update the dates.
+- Build for a much stronger successor (owner: "wenn morgen AGI kommt"): the lasting value is
+  the owner's decisions, plans, style bibles, tests and game data in plain files; tools and
+  models are plugs. Any new model, however strong, takes over through the same files and passes
+  the same fixed tests first.
 
 ## Rules
 
