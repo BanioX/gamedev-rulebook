@@ -44,3 +44,20 @@ heikle Pläne, Claude baut, ein frischer Prüfer und der Besitzer testen. Kein e
 kein neuer Server: Die Werkbank ist eine Regel, weitere KIs werden nach Bedarf eingesteckt.
 Grund: Wunsch des Besitzers (alle Möglichkeiten verbinden, nach Bedarf). Ein eigenes
 Steuer-System zu bauen hielte vom Ziel ab (D-006), darum zuerst die schlanke Form.
+
+## D-008 Ein Regelbuch, eine Quelle (2026-12-20)
+
+Entscheid: Dieses Repo ist die einzige Quelle des Regelbuchs. Das lokale Regelwerk von Hermes
+(Commit `b58309e`, als Bundle gesichert) bleibt Archiv und wird
+nicht auf GitHub gestellt. Hermes liest die Regeln hier und liefert Funde als Datei; Claude
+sortiert sie ein (Radar, Regeln) wie jedes andere Paket der Werkbank (D-007).
+Übernommen aus Hermes' Stand: seine graphify-Messung an aschenmond, Repomix und Gitingest für
+die Weitergabe ganzer Repos an andere KIs, der Hinweis auf Agent Skills in Phaser 4.3, Hermes
+als Lieferant der Wochenschau.
+Nicht übernommen: weitere Coding-Agenten (Pi, OpenCode, Kilo, Junie, Aura; Überschneidung),
+Ponytail (an Chipstorm ohne Gewinn gemessen), eine eigene Spiel-Vorlage (die Vorlage
+`neues-spiel` aus F3 ersetzt sie), Regeln, die hier schon stehen (Rollen, Trichter,
+Veröffentlichen nur mit Ja, Modell-Wahl, Sitzungsdisziplin).
+Grund: Zwei Regelbücher laufen auseinander, wie Kopien in jedem Spiel-Repo (D-002). Der Besitzer
+wünscht: «Nimm mit, was sinnvoll ist, verwirf, was nicht sinnvoll ist oder schon existiert.»
+

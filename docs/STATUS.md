@@ -8,12 +8,16 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F3)
 
 ## Für den Besitzer zu tun
 
+- Hermes sagen: Ponytail entfernen, sein Regelwerk nicht auf GitHub stellen, die Regeln aus
+  `BanioX/gamedev-rulebook` lesen und die Wochenschau als Datei liefern (D-008).
 - Gemini-Schlüssel am Computer eintragen.
 - Entscheiden, ob das Repo öffentlich bleibt (privat geht als Marktplatz genauso).
 - Entscheiden, unter welcher Lizenz das Regelbuch steht (ohne Lizenz darf es niemand sonst nutzen).
 
 ## Neu
 
+- Stand von Hermes geprüft: Nützliches übernommen (Messung, Werkzeuge, Wochenschau),
+  Doppeltes verworfen. Ein Regelbuch, eine Quelle (D-008).
 - F3: Vorlage für ein neues Spiel. `/neues-spiel` legt ein kleines lauffähiges Spiel an
   (Phaser, Spielstand, Deutsch und Englisch, Wiki, Balance-Probe, CI). Die Prüfung des
   Regelbuchs legt bei jeder Änderung ein Probe-Spiel an und prüft es ganz.
