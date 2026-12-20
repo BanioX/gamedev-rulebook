@@ -1,0 +1,36 @@
+{
+  "name": "__GAME_SLUG__",
+  "productName": "__GAME_NAME__",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test --trace off",
+    "gate": "npm run typecheck && npm test && npm run build",
+    "sim": "tsx scripts/sim.ts",
+    "wiki": "tsx scripts/wiki.ts",
+    "wiki:check": "tsx scripts/wiki.ts --check",
+    "docs": "tsx scripts/wiki.ts",
+    "look": "node scripts/look.mjs"
+  },
+  "dependencies": {
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.19.3",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}

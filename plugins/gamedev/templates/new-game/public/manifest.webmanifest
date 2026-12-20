@@ -1,0 +1,13 @@
+{
+  "name": "__GAME_NAME__",
+  "short_name": "__GAME_NAME__",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0e1016",
+  "theme_color": "#0e1016",
+  "categories": ["games"],
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

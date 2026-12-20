@@ -1,20 +1,22 @@
 # Status
 
-Stand: 2026-12-20, zuletzt von: Claude (Sitzung F2)
+Stand: 2026-12-20, zuletzt von: Claude (Sitzung F3)
 
 ## In Arbeit
 
-- Nichts. F1 und F2 sind fertig.
+- Nichts. F1, F2 und F3 sind fertig.
 
 ## Für den Besitzer zu tun
 
-- F2 übernehmen: Die Regeln zu Geld, Veröffentlichen und Recht brauchen dein Ja (D-001).
 - Gemini-Schlüssel am Computer eintragen.
 - Entscheiden, ob das Repo öffentlich bleibt (privat geht als Marktplatz genauso).
 - Entscheiden, unter welcher Lizenz das Regelbuch steht (ohne Lizenz darf es niemand sonst nutzen).
 
 ## Neu
 
+- F3: Vorlage für ein neues Spiel. `/neues-spiel` legt ein kleines lauffähiges Spiel an
+  (Phaser, Spielstand, Deutsch und Englisch, Wiki, Balance-Probe, CI). Die Prüfung des
+  Regelbuchs legt bei jeder Änderung ein Probe-Spiel an und prüft es ganz.
 - F2: alle 32 Regeln ganz ausgeschrieben, 6 Helfer (`agents/`), 6 neue Kurzbefehle
   (playtest, balance, vorschau, uebernehmen, aufraeumen, veroeffentlichen).
 - `sitzung-ende` sagt jetzt, dass die alte Sitzung archiviert werden kann.
@@ -25,4 +27,4 @@ Stand: 2026-12-20, zuletzt von: Claude (Sitzung F2)
 
 ## Nächster Schritt
 
-- F3: Vorlage `neues-spiel` nach dem Vorbild Chipstorm.
+- F4: Plugin in einem Spiel-Repo einschalten, `/lotse` und `/weiter` dort ausprobieren.
