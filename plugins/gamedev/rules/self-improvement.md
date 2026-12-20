@@ -18,7 +18,9 @@
 New repositories, tools and techniques appear every day. A short daily run searches:
 GitHub (new and trending repositories on game development, Claude Code skills and plugins,
 shaders and effects), the Claude plugin directory, the Claude Code changelog, r/gamedev,
-Hacker News, postmortems on gamedeveloper.com.
+Hacker News, postmortems on gamedeveloper.com, and the social channels where most news appears
+first: X, Reddit, YouTube, TikTok, Instagram (through web search; follow a post back to its
+repository or paper before judging it).
 
 Each find becomes one line in `knowledge/radar.md`: date, link, license, "use for us", status
 (`new`, `trial`, `adopted`, `rejected` with reason). The radar only collects; rules do not change.

@@ -12,7 +12,9 @@ Read `plugins/gamedev/rules/self-improvement.md` first; it defines the loops. Ar
 1. Search, at most about 15 queries: GitHub (repositories created or trending in the last days on
    game development, Phaser, Godot, Capacitor, shaders, procedural art and audio, Claude Code
    skills and plugins), the Claude Code changelog, the Claude plugin directory, r/gamedev,
-   Hacker News, gamedeveloper.com postmortems.
+   Hacker News, gamedeveloper.com postmortems, and X, Reddit, YouTube,
+   TikTok and Instagram through web search (a post is a pointer: find the repository or source
+   behind it before listing it).
 2. Keep only finds that pass the filter in rules/self-improvement.md. Skip what is already listed.
 3. Append one row per find to `plugins/gamedev/knowledge/radar.md` (status `new`); new
    postmortems go to `knowledge/postmortems.md`.
