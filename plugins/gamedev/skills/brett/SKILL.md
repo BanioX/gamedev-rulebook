@@ -79,6 +79,14 @@ Python with Pillow and NumPy. Put the picture in its own folder first; it is unt
 | ChatGPT and Codex | closest to the reference, plain, true small grid | when the look must match old art |
 | Gemini app, normal chat | softer, simpler shapes | fallback |
 
+## Fixed test for new image models
+
+Image models change every few weeks. Before a new model (or a new version) replaces the one in
+the table above, it gets prompt A of the art board with the same reference picture, and the
+result goes next to the earlier ones on the board: sharpness at the native grid, all views
+right, shapes kept. The table changes only when the new model wins; record the date. The
+earlier results stay as the series that shows how the models improve.
+
 ## Computer use
 
 The owner would like Claude to type the prompts into the Gemini desktop app himself. That works

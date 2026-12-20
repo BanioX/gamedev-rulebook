@@ -5,7 +5,8 @@
 > immer teurer. Dazu kommt: Recherche, Ideen und Bewertungen machen deine anderen KIs, Claude
 > baut nur. Bilder kosten viel, darum höchstens zehn pro Nachricht. Modell der Sitzung: Opus
 > für Werkstatt, Planung und schwere Fehler, Sonnet für klare Aufträge, Haiku für Kleinkram,
-> Fable nur, wenn Opus scheitert. Kleines gibt Claude an günstigere Helfer ab.
+> Fable nur, wenn Opus scheitert. Kleines gibt Claude an günstigere Helfer ab. Modelle kommen
+> und gehen laufend: Namen gelten mit Datum, ein neues Modell muss erst den festen Test bestehen.
 
 ## Where the tokens go (biggest first)
 
@@ -39,6 +40,21 @@ running Claude Code session). Claude says which one fits when it recommends a ne
   and keeps only judgement and integration itself.
 - Pictures come from image models, not from Claude: which one for what is in the skill `brett`
   ("Which image model").
+
+## Models change all the time (owner, 20.12.2026)
+
+Claude, Gemini, ChatGPT and the image models get new versions every few weeks. So:
+
+- The tables name roles first (strongest, middle, smallest; sharpest image model). A model
+  name is a snapshot with its date, never a rule by itself.
+- A new model the owner or the radar names goes into `knowledge/radar.md` as `new`, with the
+  date and who named it. Nothing switches on a name alone.
+- Switch only after the fixed test: the same task, old and new model side by side. For image
+  models the test is prompt A of the art board with the same reference picture (skill `brett`,
+  "Fixed test"), like the well-known clip that shows how fast video models improve. For Claude
+  models: the same three tasks of the measured trial above.
+- Once a month (or when the owner names a new model), check the tables of this file and of
+  `brett` against the radar and update the dates.
 
 ## Rules
 
