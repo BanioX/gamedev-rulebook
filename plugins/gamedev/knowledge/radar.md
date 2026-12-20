@@ -19,3 +19,9 @@ Columns: date | name and link | license | use for us | status
 | 2026-12-20 | High-star GitHub repositories on game dev and Claude skills (weekly scan) | varies | Source for the radar; stars are a hint, not proof | adopted |
 | 2026-12-20 | Further chatbots (for example Grok) and AI companion apps | various | No new ability beside Claude, ChatGPT and Gemini | rejected (overlap) |
 | 2026-12-20 | AI coding extensions for editors (for example Copilot, Cline, Cursor) | various | Need a code editor; the owner does not code, Claude builds in the cloud | rejected (no fit) |
+| 2026-12-20 | graphify (repeat): claimed to save tokens | check | Measured trial planned (rules/token-economy.md) before any adoption | trial |
+| 2026-12-20 | Agent chat bots in WhatsApp or Telegram (multi-agent setups) | various | Owner already reaches Claude from the iPhone app; extra servers and risk | rejected (overlap) |
+| 2026-12-20 | Kimi, DeepSeek, Meta AI, ChatGPT, Gemini as relay team | various | Ideas, critique and summaries outside Claude's usage limit (rules/ai-relay.md) | adopted |
+| 2026-12-20 | ludo.ai (AI game art generator) | paid | Concept and style exploration only | new |
+| 2026-12-20 | Stefan 3D (YouTube creator, owner's role model) | - | Watch for techniques and workflows | new |
+
