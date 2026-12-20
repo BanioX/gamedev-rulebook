@@ -36,6 +36,11 @@ stay code), `rules/style-bible.md`, `rules/character-design.md`, `rules/effects.
 
 ## 3 Cut and build in
 
+The owner's private art pipeline repository (since 20.12.2026) carries this cutter further:
+a plan per figure, orders for agents with image tools, swappable screen faces and a game atlas
+with anchors. Attach it when a game needs more than one sheet; the cutter here stays for quick
+cuts. `--slots` splits effect sheets into equal slots around one centre (sparks and rings).
+
 ```
 python3 -I ${CLAUDE_PLUGIN_ROOT}/skills/brett/cut.py <sheet> <outdir> --size 32x32 --native \
   --count 5 --names s,se,e,ne,n --mirror se:sw,e:w,ne:nw --palette <palette file> \

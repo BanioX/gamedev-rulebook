@@ -4,7 +4,7 @@
 Run with python3 -I (the picture is untrusted data):
   python3 -I cut.py SHEET OUTDIR --size 24x24 [--key green|black|auto] [--count 5]
       [--names a,b,c] [--anchor bottom|center] [--palette FILE] [--outline N]
-      [--mirror a:b,c:d] [--fit 1.0]
+      [--mirror a:b,c:d] [--fit 1.0] [--native] [--slots] [--use 1-7,18]
 
 Steps: remove the flat background (pure green or black), split the figures by the empty
 columns and rows between them, scale all figures of one sheet by the same factor so they
@@ -16,6 +16,8 @@ one character per pixel, '.' = transparent, '1'..'9','a'.. = index in base 36).
 --palette reads every #rrggbb or #rrggbbaa token of a file in order; the position is the
 index, tokens with alpha 00 are kept as transparent slots and never matched. --colors N keeps
 only the first N tokens (files that hold more than the game palette, such as brand colours).
+--slots splits the sheet into --count equal slots around one shared centre instead of by
+empty columns: for effect sheets, whose sparks and rings the column split tears or joins.
 --native finds the pixel grid of the picture (image models draw big square pixels) and takes
 every grid cell as one game pixel: sharp, nothing averaged. The frame then has the picture's own
 size; --size only names the size the frame should show at in the game (frames.json "show").
@@ -99,6 +101,30 @@ def find_sprites(solid, count):
         for x0, x1 in spans:
             ys = np.where(solid[:, x0:x1].any(axis=1))[0]
             boxes.append((x0, ys[0], x1, ys[-1] + 1))
+    return boxes
+
+
+def slot_boxes(solid, count):
+    """Equal slots across the sheet, one box per slot, all the same size around the slot
+    centre: for effects, whose sparse frames (sparks, rings) the empty-column split tears."""
+    h, w = solid.shape
+    step = w / count
+    cols = solid.any(axis=0)
+    rows = np.where(solid.any(axis=1))[0]
+    cy = (rows[0] + rows[-1] + 1) / 2
+    half_y = max(rows[-1] + 1 - cy, cy - rows[0])
+    half_x = 0
+    for i in range(count):
+        c = (i + 0.5) * step
+        xs = np.where(cols[int(i * step):int((i + 1) * step)])[0] + int(i * step)
+        if len(xs):
+            half_x = max(half_x, c - xs[0], xs[-1] + 1 - c)
+    half_x = min(half_x, step / 2)
+    boxes = []
+    for i in range(count):
+        c = (i + 0.5) * step
+        boxes.append((max(0, int(c - half_x)), max(0, int(cy - half_y)),
+                      min(w, int(np.ceil(c + half_x))), min(h, int(np.ceil(cy + half_y)))))
     return boxes
 
 
@@ -217,6 +243,8 @@ def main():
     ap.add_argument("--outline", type=int, default=-1, help="palette index of the outline, -1 = none")
     ap.add_argument("--fit", type=float, default=1.0, help="share of the frame the largest figure fills")
     ap.add_argument("--native", action="store_true", help="keep the picture's own pixel grid, no scaling")
+    ap.add_argument("--slots", action="store_true",
+                    help="split into --count equal slots with one shared centre (effects)")
     ap.add_argument("--mirror", default="", help="extra frames as source:new, flipped left-right")
     a = ap.parse_args()
 
@@ -235,7 +263,9 @@ def main():
         rim = near & solid
         rb = np.maximum(img[..., 0], img[..., 2])
         img[..., 1] = np.where(rim, np.minimum(img[..., 1], rb), img[..., 1])
-    boxes = find_sprites(solid, a.count)
+    if a.slots and not a.count:
+        sys.exit("--slots needs --count")
+    boxes = slot_boxes(solid, a.count) if a.slots else find_sprites(solid, a.count)
     if not boxes:
         sys.exit("no figures found")
     if a.count and len(boxes) != a.count:
