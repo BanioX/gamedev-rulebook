@@ -7,6 +7,28 @@ Rule basis: D-009 (AI pictures for characters, bosses, effects; floors, particle
 stay code), `rules/style-bible.md`, `rules/character-design.md`, `rules/effects.md`,
 `rules/legal-rights.md`. Example: Chipstorm, `art/board/` and `src/art/ai.ts`.
 
+## Style ladder (before any set is produced)
+
+The owner knows games as a player and lacks the design terms, so show, then name. Render the
+same object in several clearly labelled degrees of style (pixel, flat, cel, hand-painted,
+sculpted, hyper-real) and let the owner point at one. Name the pick twice, in the owner's words
+and with the technical term, and write both into the style bible. Figures, icons and menus
+all follow that one pick (knowledge/lessons.md, Art).
+
+## Order of work on the board
+
+One endless board per character, in this order (streamer clip, December 2026):
+
+1. Idea and licensed photo references.
+2. Quick sketches of 4 to 5 directions, then painted look sheets.
+3. The kit (the figure's moves) as text.
+4. A rough mock-up of each move in the real arena.
+5. ONE master sheet of the figure in eight directions (section 2: 5 drawn, 3 mirrored) on a
+   flat key colour. It is what keeps the figure consistent.
+6. Per move one sheet of about 5 key poses, body only, with the master sheet attached as
+   reference; effects on separate sheets (rules/animation.md, rules 2 and 10).
+7. Every sheet in two tries, A and B; the owner picks and writes why. Then cut to the atlas.
+
 ## 1 Board (once per game)
 
 1. Read the game's style bible (or `docs/ART_SPEC.md`) and palette file.

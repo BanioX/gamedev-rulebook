@@ -59,6 +59,14 @@ Format: **Lesson** - evidence - rule it produced.
 - One rule source (`AGENTS.md`) with short pointers from other tool files (private project).
 - Grilling rounds for open decisions with one recommendation per question (A1X skill `befragen`).
 
+- **One master sheet keeps a figure consistent, and timing carries the motion, not many
+  drawings.** About 5 key poses per move, each sheet made with the master sheet as reference
+  (streamer clip shared by the owner, December 2026; image model not stated). - skills/brett:
+  order of work; rules/animation.md: rules 2, 10 and 11.
+- **Icons, menus and figures must come from one mould, and an owner without design terms
+  cannot order a style by name** (a project of the owner, December 2026). - skills/brett:
+  style ladder before production.
+
 ## Inbox
 
 New lessons from game sessions land here; the weekly review sorts them into the sections above.

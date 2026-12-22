@@ -22,7 +22,8 @@
 1. **Code or AI, by kind:** floors, particles, UI and icons are generated from `src/art`;
    characters, bosses and effect sheets may come from image models (D-009). AI sheets sit in
    `art/ai/<name>/` with the prompt file; a script cuts them (chroma key, fixed slots, mirrored
-   directions) into the atlas, which stays a build output.
+   directions) into the atlas, which stays a build output. Both kinds follow one style, picked
+   on the style ladder (skills/brett).
 2. **One palette:** drawing functions accept palette indexes only. Add a colour to the palette file
    first, then use it. Darker and lighter variants come from helper functions, not new hex values.
 3. **Pixel painter order:** fill, shade (light top left), then outline last, so contours stay clean.
